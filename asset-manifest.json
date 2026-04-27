@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/neurosync/static/css/main.be546036.css",
+    "main.js": "/neurosync/static/js/main.b409168e.js",
+    "static/js/206.c1d48900.chunk.js": "/neurosync/static/js/206.c1d48900.chunk.js",
+    "static/media/bg-calm.jpg": "/neurosync/static/media/bg-calm.2199dcd25e6dcb838c5b.jpg",
+    "index.html": "/neurosync/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.be546036.css",
+    "static/js/main.b409168e.js"
+  ]
+}
